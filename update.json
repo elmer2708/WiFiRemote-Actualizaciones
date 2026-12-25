@@ -1,0 +1,11 @@
+{
+  "packageId": "local.wifiremote.android",
+  "versionName": "1.1",
+  "versionCode": 2,
+  "minSdk": 24,
+  "targetSdk": 37,
+  "fileName": "WiFiRemote_V1.1.apk",
+  "sizeBytes": 16395283,
+  "sha256": "2801b1d3ac974ab799b990ded80b3979e0595ebe2df00cdf85372b908101f5a4",
+  "releaseTag": "v1.1"
+}
